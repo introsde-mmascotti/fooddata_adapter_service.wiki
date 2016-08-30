@@ -19,7 +19,18 @@ getter and setter methods:
 * *kcal*: the calories per serving
 * *serving_size_quantity*: the serving size
 * *serving_size_unit*: the unit of the serving size
-* *serving_weight*: the weight of a serving
+* *serving_weight*: the weight of a serving  
+
+```
+<complexType name="product">
+    <attribute name="item_name" type="string" />
+    <attribute name="brand_name" type="string" />
+    <attribute name="nf_calories" type="double" />
+    <attribute name="nf_serving_size_qty" type="double" />
+    <attribute name="nf_serving_size_unit" type="string" />
+    <attribute name="nf_serving_weight_grams" type="int" />
+</complexType>
+```
 
 ##Methods
 
