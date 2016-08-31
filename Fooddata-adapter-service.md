@@ -8,6 +8,10 @@ The Nutritionix api is accessed via [Mashape](https://market.mashape.com/msilver
 
 #Using the webservice
 
+## WSDL location
+
+``` https://isdemm-food-data-adapter.herokuapp.com/fooddata/adapter?wsdl ```
+
 ##Objects
 
 ###Product
